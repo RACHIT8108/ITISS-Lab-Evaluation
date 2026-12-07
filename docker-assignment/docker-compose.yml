@@ -1,7 +1,0 @@
-services:
-  web:
-    image: rachit8108/my-python-app:v1
-    container_name: compose-python-app
-    ports:
-      - "5000:5000"
-    restart: unless-stopped
